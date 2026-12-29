@@ -16,6 +16,11 @@ Ask a business question in plain Arabic or English and it writes one read-only S
 
 <img src="https://raw.githubusercontent.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent/main/docs/screenshot.png" width="720" alt="Text-to-SQL app: an Arabic question, a written answer, a chart and a table">
 
+### Wesal AI — Egyptian sign language to speech (team project)
+A real-time app that turns supported Egyptian sign language into spoken Arabic text and shows the other person's speech on screen. Hand landmarks from MediaPipe, a letters model, and an 11-word vocabulary model. My work: the words data pipeline and the Subject-Disjoint split, a benchmark comparing three word-model approaches, and the runtime accuracy, audio and evaluation improvements, merged as 10 pull requests.
+`Python` `MediaPipe` `scikit-learn` `OpenCV` `TTS / STT`
+[Repository](https://github.com/Abdallah-Nabil2006/wesal-ai)
+
 ### KFS AI Assistant
 A RAG assistant for students of my faculty: it answers questions about the 40+ page internal bylaws and cites the article the answer came from, with a GPA/CGPA calculator built on the faculty's official grade table. Works offline after the first setup.
 `Python` `FastAPI` `ChromaDB` `Gemini embeddings`
@@ -25,11 +30,6 @@ A RAG assistant for students of my faculty: it answers questions about the 40+ p
 A research assistant that searches ArXiv, Wikipedia and DuckDuckGo, reads uploaded PDFs, and answers with APA citations, in Arabic and English.
 `Python` `Agno` `Chainlit` `OpenRouter`
 [Repository](https://github.com/mohame1aaaarh/research-assistant-agent)
-
-### Wesal AI — Egyptian sign language to speech (team project)
-A real-time app that turns supported Egyptian sign language into spoken Arabic text and shows the other person's speech on screen. Hand landmarks from MediaPipe, a letters model, and an 11-word vocabulary model. My work: the words data pipeline and the Subject-Disjoint split, a benchmark comparing three word-model approaches, and the runtime accuracy, audio and evaluation improvements, merged as 10 pull requests.
-`Python` `MediaPipe` `scikit-learn` `OpenCV` `TTS / STT`
-[Repository](https://github.com/Abdallah-Nabil2006/wesal-ai)
 
 ---
 
