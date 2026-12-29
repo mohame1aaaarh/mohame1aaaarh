@@ -1,5 +1,7 @@
 # ENG.MAO
 
+> خيرُ الكلامِ ما قلّ ودلّ.
+
 **Mohammed Abd-Elfattah Othman** — AI engineering student at Kafrelsheikh University, Egypt.
 I build applied AI systems: LLM agents that query real data, RAG over Arabic documents, and computer vision, plus the apps around them.
 
@@ -56,3 +58,5 @@ I also build client websites and dashboards, mostly in private repositories.
 ---
 
 Open to freelance work on AI assistants, RAG systems and internal tools — [mohamed1alaalmy@gmail.com](mailto:mohamed1alaalmy@gmail.com)
+
+> لا أعدك أني الأفضل، لكن أعدك أن أتعلم كل يوم لأكون أقرب لذلك.
