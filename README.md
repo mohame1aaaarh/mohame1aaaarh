@@ -1,139 +1,58 @@
 # ENG.MAO
 
-> خيرُ الكلامِ ما قلّ ودلّ.
-
-أنا **محمد عبد الفتاح عثمان** (Mohammed Abd-Elfattah Othman)، طالب بكلية الذكاء الاصطناعي، جامعة كفر الشيخ.
-شغلي على الذكاء الاصطناعي التطبيقي: تدريب نماذج، بناء وكلاء، وربط النماذج اللغوية بأدوات حقيقية.
+**Mohammed Abd-Elfattah Othman** — AI engineering student at Kafrelsheikh University, Egypt.
+I build applied AI systems: LLM agents that query real data, RAG over Arabic documents, and computer vision, plus the apps around them.
 
 ---
 
-## 🏅 الشهادة
+## AI & Machine Learning
 
-**Advanced Learning Algorithms** من Stanford Online و DeepLearning.AI على Coursera، أغسطس 2026، 34 ساعة.
-[اعرض الشهادة](https://coursera.org/share/45c44d2c5c5bb5a4363dc6b23a508023)
+### Text-to-SQL & Analytics Agent
+Ask a business question in plain Arabic or English and it writes one read-only SQL query against your database, runs it, and returns a written answer with a chart and a table. Model-agnostic (any OpenAI-compatible endpoint), with a SQL guard that allows SELECT only, an automatic schema reader, and 12 domain sub-skills that carry the right formulas and definitions for each area. Scored 17/20 on a 20-question execution-accuracy eval.
+`Python` `Streamlit` `SQLite / PostgreSQL` `Pandas` `LLM-agnostic`
+[Repository](https://github.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent) · [Eval report](https://github.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent/blob/main/eval/report.md)
 
-- بناء وتدريب شبكة عصبية بـ TensorFlow للتصنيف متعدد الفئات
-- أشجار القرار و Random Forest و Boosted Trees
-- تحسين تعميم النموذج وتقييمه على بيانات حقيقية
-
----
-
-## 🤖 مشاريع الذكاء الاصطناعي
-
-### Enterprise Text-to-SQL & Analytics Agent
-نظام بيدرّب نموذج مفتوح المصدر (Qwen2.5-Coder / Llama 3.1) بـ QLoRA و Unsloth على داتاسيت Text-to-SQL، عشان يحوّل سؤال بالعربي أو الإنجليزي لاستعلام SQL على قاعدة بيانات حقيقية، مع مقارنة النموذج الأساسي بالنموذج بعد التدريب.
-`PyTorch` `Unsloth` `QLoRA` `Hugging Face` `FastAPI`
-[المستودع](https://github.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent)
-
-### Research Assistant Agent
-مساعد بحث مبني على Agno و Chainlit: بيبحث في ArXiv وويكيبيديا وDuckDuckGo، بيقرأ ملفات PDF، وبيجاوب بتوثيق APA، بالعربي والإنجليزي.
-`Python` `Agno` `Chainlit` `OpenRouter`
-[المستودع](https://github.com/mohame1aaaarh/research-assistant-agent)
-
-### wesal-ai (مشروع فريق)
-تطبيق بيترجم لغة الإشارة لكلام. شغلي فيه تجهيز بيانات الكلمات وتقسيم Subject-Disjoint، مع اختبارات قبل الدمج.
-`Python` `Computer Vision` `OpenCV`
+<img src="https://raw.githubusercontent.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent/main/docs/screenshot.png" width="720" alt="Text-to-SQL app: an Arabic question, a written answer, a chart and a table">
 
 ### KFS AI Assistant
-مساعد لطلاب كلية الذكاء الاصطناعي، بيجاوب من اللائحة الرسمية للكلية.
-`HTML`
-[المستودع](https://github.com/mohame1aaaarh/KFS-AI-Assistant)
+A RAG assistant for students of my faculty: it answers questions about the 40+ page internal bylaws and cites the article the answer came from, with a GPA/CGPA calculator built on the faculty's official grade table. Works offline after the first setup.
+`Python` `FastAPI` `ChromaDB` `Gemini embeddings`
+[Repository](https://github.com/mohame1aaaarh/KFS-AI-Assistant)
 
----
-
-## 📱 تطبيقات موبايل
-
-- **[Khalas](https://github.com/mohame1aaaarh/Khalas)**: إدارة مهام بـ Flutter و Supabase، وبيانات كل مستخدم معزولة بـ Row Level Security.
-- **[Weather App](https://github.com/mohame1aaaarh/weather-app-riverpod)**: تطبيق طقس بـ Flutter على Open-Meteo، بحالات تحميل وخطأ واختبارات.
-
-<img src="https://raw.githubusercontent.com/mohame1aaaarh/weather-app-riverpod/main/docs/screenshots/data_state.png" alt="Weather App screenshot" width="300">
-
----
-
-## 💼 الخبرة
-
-**Operating Partner (L1) في We The Flywheel**، عن بعد، من نوفمبر 2026.
-
-إدارة وتسليم مهام المواقع والمحتوى بالاعتماد على وكلاء ذكاء اصطناعي: توجيههم، مراجعة شغلهم، وتسليم النتائج.
-
----
-
-## 🧰 الأدوات
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-
----
-
-> لا أعدك أني الأفضل، لكن أعدك أن أتعلم كل يوم لأكون أقرب لذلك.
-
----
-
-<details>
-<summary><b>English version</b></summary>
-
-<br>
-
-### Mohammed Abd-Elfattah Othman
-AI student at the Faculty of Artificial Intelligence, Kafr El-Sheikh University.
-I work on applied AI: training models, building agents, and connecting language models to real tools.
-
-### 🏅 Certificate
-
-**Advanced Learning Algorithms** from Stanford Online and DeepLearning.AI on Coursera, August 2026, 34 hours.
-[View the certificate](https://coursera.org/share/45c44d2c5c5bb5a4363dc6b23a508023)
-
-- Built and trained a neural network in TensorFlow for multi-class classification
-- Decision trees, Random Forest and Boosted Trees
-- Improving model generalization and evaluating it on real data
-
-### 🤖 AI projects
-
-#### Enterprise Text-to-SQL & Analytics Agent
-Fine-tunes an open-source model (Qwen2.5-Coder / Llama 3.1) with QLoRA and Unsloth on a Text-to-SQL dataset, so it turns an Arabic or English question into a SQL query against a real database, and compares the base model with the fine-tuned one.
-`PyTorch` `Unsloth` `QLoRA` `Hugging Face` `FastAPI`
-[Repository](https://github.com/mohame1aaaarh/Fine-Tuned-Enterprise-Text-to-SQL-Analytics-Agent)
-
-#### Research Assistant Agent
-A research assistant built on Agno and Chainlit: it searches ArXiv, Wikipedia and DuckDuckGo, reads PDF files, and answers with APA citations, in Arabic and English.
+### Research Assistant Agent
+A research assistant that searches ArXiv, Wikipedia and DuckDuckGo, reads uploaded PDFs, and answers with APA citations, in Arabic and English.
 `Python` `Agno` `Chainlit` `OpenRouter`
 [Repository](https://github.com/mohame1aaaarh/research-assistant-agent)
 
-#### wesal-ai (team project)
-An app that translates sign language into speech. My part was preparing the word data and the Subject-Disjoint split, with testing before merging.
-`Python` `Computer Vision` `OpenCV`
-
-#### KFS AI Assistant
-An assistant for students of the Faculty of Artificial Intelligence that answers from the college's official bylaws.
-`HTML`
-[Repository](https://github.com/mohame1aaaarh/KFS-AI-Assistant)
-
-### 📱 Mobile apps
-
-- **[Khalas](https://github.com/mohame1aaaarh/Khalas)**: task management with Flutter and Supabase, where each user's data is isolated with Row Level Security.
-- **[Weather App](https://github.com/mohame1aaaarh/weather-app-riverpod)**: a Flutter weather app on Open-Meteo, with loading and error states and tests.
-
-<img src="https://raw.githubusercontent.com/mohame1aaaarh/weather-app-riverpod/main/docs/screenshots/data_state.png" alt="Weather App screenshot" width="300">
-
-### 💼 Experience
-
-**Operating Partner (L1) at We The Flywheel**, remote, since November 2026.
-
-Running and delivering site and content tasks with AI agents: directing them, reviewing their work, and delivering the results.
-
-### 🧰 Tools
-
-![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+### Wesal AI — Egyptian sign language to speech (team project)
+A real-time app that turns supported Egyptian sign language into spoken Arabic text and shows the other person's speech on screen. Hand landmarks from MediaPipe, a letters model, and an 11-word vocabulary model. My work: the words data pipeline and the Subject-Disjoint split, a benchmark comparing three word-model approaches, and the runtime accuracy, audio and evaluation improvements, merged as 10 pull requests.
+`Python` `MediaPipe` `scikit-learn` `OpenCV` `TTS / STT`
+[Repository](https://github.com/Abdallah-Nabil2006/wesal-ai)
 
 ---
 
-> I don't promise to be the best, but I promise to learn every day to get closer to it.
+## Mobile & other projects
 
-</details>
+- **[Khalas](https://github.com/mohame1aaaarh/Khalas)** — task manager in Flutter and Supabase: priorities, categories, due dates, and per-user data isolation with Row Level Security.
+- **[Weather App](https://github.com/mohame1aaaarh/weather-app-riverpod)** — Flutter weather app on the Open-Meteo API with Riverpod and Dio, loading and error states, and tests.
+- **[StockPro](https://github.com/mohame1aaaarh/stockpro)** — small-business inventory system: products, suppliers, purchases, sales and daily reports.
+- **[terminal-welcome](https://github.com/mohame1aaaarh/terminal-welcome)** — animated terminal welcome banner with live CPU, RAM, GPU and VRAM bars, for Linux and Windows.
+
+I also build client websites and dashboards, mostly in private repositories.
+
+## Certificate
+
+**Advanced Learning Algorithms** — Stanford Online and DeepLearning.AI (Coursera), August 2026, 34 hours. Neural networks in TensorFlow, decision trees and ensembles, and how to evaluate and improve a model's generalization.
+[View certificate](https://coursera.org/share/45c44d2c5c5bb5a4363dc6b23a508023)
+
+## Experience
+
+**Operating Partner (L1), We The Flywheel** — remote, since November 2026. Running and delivering web and content tasks with AI agents: directing them, reviewing their output, and shipping the result.
+
+## Tools
+
+`Python` `FastAPI` `Streamlit` `ChromaDB` `Pandas` `OpenCV` `MediaPipe` `scikit-learn` `Flutter / Dart` `Supabase` `Git`
+
+---
+
+Open to freelance work on AI assistants, RAG systems and internal tools — [mohamed1alaalmy@gmail.com](mailto:mohamed1alaalmy@gmail.com)
